@@ -1,0 +1,150 @@
+{
+  "components": {
+    "embedding": {
+      "elements": "508,559,360",
+      "bf16_file_payload": "1,017,118,720",
+      "quant_payload": "1,017,118,720",
+      "quant_bpw": 16.0,
+      "bytes_saved": "0"
+    },
+    "hc": {
+      "elements": "410,787,840",
+      "bf16_file_payload": "821,575,680",
+      "quant_payload": "821,575,680",
+      "quant_bpw": 16.0,
+      "bytes_saved": "0"
+    },
+    "delta": {
+      "elements": "1,213,864,704",
+      "bf16_file_payload": "2,427,729,408",
+      "quant_payload": "2,427,729,408",
+      "quant_bpw": 16.0,
+      "bytes_saved": "0"
+    },
+    "routed_expert": {
+      "elements": "38,654,705,664",
+      "bf16_file_payload": "77,309,411,328",
+      "quant_payload": "21,743,566,848",
+      "quant_bpw": 4.50006103515625,
+      "bytes_saved": "55,565,844,480"
+    },
+    "router": {
+      "elements": "25,165,824",
+      "bf16_file_payload": "50,331,648",
+      "quant_payload": "50,331,648",
+      "quant_bpw": 16.0,
+      "bytes_saved": "0"
+    },
+    "shared_expert": {
+      "elements": "150,994,944",
+      "bf16_file_payload": "301,989,888",
+      "quant_payload": "301,989,888",
+      "quant_bpw": 16.0,
+      "bytes_saved": "0"
+    },
+    "shared_gate": {
+      "elements": "98,304",
+      "bf16_file_payload": "196,608",
+      "quant_payload": "196,608",
+      "quant_bpw": 16.0,
+      "bytes_saved": "0"
+    },
+    "vision": {
+      "elements": "446,571,248",
+      "bf16_file_payload": "893,142,496",
+      "quant_payload": "893,142,496",
+      "quant_bpw": 16.0,
+      "bytes_saved": "0"
+    },
+    "ple_buffers": {
+      "elements": "35",
+      "bf16_file_payload": "280",
+      "quant_payload": "280",
+      "quant_bpw": 64.0,
+      "bytes_saved": "0"
+    },
+    "ple_other": {
+      "elements": "21,028,864",
+      "bf16_file_payload": "42,057,728",
+      "quant_payload": "42,057,728",
+      "quant_bpw": 16.0,
+      "bytes_saved": "0"
+    },
+    "indexer": {
+      "elements": "15,731,712",
+      "bf16_file_payload": "31,463,424",
+      "quant_payload": "31,463,424",
+      "quant_bpw": 16.0,
+      "bytes_saved": "0"
+    },
+    "qsa": {
+      "elements": "327,161,856",
+      "bf16_file_payload": "654,323,712",
+      "quant_payload": "654,323,712",
+      "quant_bpw": 16.0,
+      "bytes_saved": "0"
+    },
+    "output": {
+      "elements": "508,559,360",
+      "bf16_file_payload": "1,017,118,720",
+      "quant_payload": "1,017,118,720",
+      "quant_bpw": 16.0,
+      "bytes_saved": "0"
+    },
+    "mtp": {
+      "elements": "858,624,768",
+      "bf16_file_payload": "1,717,249,536",
+      "quant_payload": "1,717,249,536",
+      "quant_bpw": 16.0,
+      "bytes_saved": "0"
+    },
+    "ngram_table": {
+      "elements": "20,480,458,752",
+      "bf16_file_payload": "40,960,917,504",
+      "quant_payload": "20,480,458,756",
+      "quant_bpw": 8.000000001562466,
+      "bytes_saved": "20,480,458,748"
+    }
+  },
+  "averages": {
+    "all_items": {
+      "elements": "63,622,313,235",
+      "bf16_file_payload": "127,244,626,680",
+      "quant_payload": "51,198,323,452",
+      "quant_bpw": 6.437782073454658,
+      "bytes_saved": "76,046,303,228"
+    },
+    "floating": {
+      "elements": "63,622,313,200",
+      "bf16_file_payload": "127,244,626,400",
+      "quant_payload": "51,198,323,172",
+      "quant_bpw": 6.437782041788446,
+      "bytes_saved": "76,046,303,228"
+    },
+    "text_with_ple": {
+      "elements": "62,317,117,184",
+      "bf16_file_payload": "124,634,234,368",
+      "quant_payload": "48,587,931,140",
+      "quant_bpw": 6.237506911179777,
+      "bytes_saved": "76,046,303,228"
+    },
+    "text_no_ngram": {
+      "elements": "41,836,658,432",
+      "bf16_file_payload": "83,673,316,864",
+      "quant_payload": "28,107,472,384",
+      "quant_bpw": 5.374706955563386,
+      "bytes_saved": "55,565,844,480"
+    },
+    "dense_plus_experts": {
+      "elements": "40,798,510,848",
+      "bf16_file_payload": "81,597,021,696",
+      "quant_payload": "26,031,177,216",
+      "quant_bpw": 5.104338697651477,
+      "bytes_saved": "55,565,844,480"
+    }
+  },
+  "extra_two_passes_bytes": {
+    "all": "4,337,128,704",
+    "expert_only": "3,623,927,808"
+  }
+}

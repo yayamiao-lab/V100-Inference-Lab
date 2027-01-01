@@ -1,0 +1,3 @@
+case,single,multi,fallback,comparisons,mismatches
+wfs,437760,26144,0,7850496,0
+avx2,436544,26144,0,7840768,0

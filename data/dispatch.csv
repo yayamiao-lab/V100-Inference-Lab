@@ -1,0 +1,4 @@
+case,fused,limit0,limit3,cpu0,cpu3,choices,changed_keys,keys,changed_layers,layers
+dynamic,1,40960,15360,900,890,1920,72,72,70,360
+fixed,1,40960,40960,948,940,1920,64,72,47,360
+fixed,0,40960,15360,947,947,1920,0,72,0,360

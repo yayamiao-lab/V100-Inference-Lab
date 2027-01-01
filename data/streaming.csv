@@ -1,0 +1,7 @@
+case,policy,sessions,packets,late_packets,answers,repeated,early,first_play_median_s,late_answers,stream_ok,joint
+dense,off,4,288,12,20,0,0,2.35563,16,4,0
+dense,once,4,288,10,20,0,0,2.35764,16,4,0
+dense,tail,4,288,12,20,0,0,2.359745,16,4,0
+sparse,off,4,288,6,20,2,4,2.08134,12,6,0
+sparse,once,4,288,2,20,0,0,2.08066,12,2,0
+sparse,tail,4,288,2,20,0,0,2.08394,12,2,0

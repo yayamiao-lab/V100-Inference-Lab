@@ -1,0 +1,22 @@
+
+.env
+secret.json
+*.key
+*.pem
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.DS_Store
+
+# Local Agnes builds and generated model files
+/agnes/mse/*.so
+/agnes/mse/*.so.new
+/agnes/*.o
+/agnes/bench
+/agnes/local-results.csv
+*.safetensors
+*.ninfer
+*.onecw
+.rtn/

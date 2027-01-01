@@ -1,0 +1,3 @@
+case,bucket,threshold_us,slow_calls,slow_ms_per_step,simultaneous_idle_ms
+s_off_sweep_cuda,short,100,3715,2.988,0.691
+gsq_off_sweep_cuda,short,100,58,0.022,0.531

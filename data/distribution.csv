@@ -1,0 +1,11 @@
+case,split,labels,ppl,kl_nats,agreement
+s,calibration,1135,5.951686,0.070568,0.885463
+s,independent,2945,2.316518,0.1608,0.912054
+m,calibration,1135,5.819648,0.046404,0.909251
+m,independent,2945,2.34949,0.120136,0.914431
+native,calibration,1135,5.679112,0,1
+native,independent,2945,2.27034,0,1
+gsq,calibration,1135,7.047617,0.266009,0.757709
+gsq,independent,2945,2.708806,0.402059,0.849236
+fitq,calibration,1135,5.778763,0.023838,0.929515
+fitq,independent,2945,2.276252,0.053436,0.948048
